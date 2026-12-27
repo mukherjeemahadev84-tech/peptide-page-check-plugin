@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peptide-page-check": {
+      "type": "http",
+      "url": "https://check.corpovadeeptech.com/mcp"
+    }
+  }
+}
