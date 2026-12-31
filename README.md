@@ -1,6 +1,6 @@
 # Peptide Page Check
 
-Screens peptide product-page text for FDA intended-use signals and shows the warning letter behind each finding.
+Screens peptide product-page text for FDA intended-use signals and gives the reason for each finding, with the FDA warning letter where there is one.
 
 ## Use
 Install, sign in when asked, paste a product page and say: "Check this page."

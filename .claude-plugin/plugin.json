@@ -2,7 +2,7 @@
   "name": "peptide-page-check",
   "displayName": "Peptide Page Check",
   "version": "1.0.2",
-  "description": "Screens peptide product pages for FDA intended-use signals, with the warning letter behind each finding. Free checks, then a paid account.",
+  "description": "Screens peptide product pages for FDA intended-use signals, with the reason for each finding and the FDA warning letter where there is one. Free checks, then a paid account.",
   "author": {
     "name": "Mahadev Mukherjee",
     "email": "founder@corpovadeeptech.com"
